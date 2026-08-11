@@ -1,0 +1,9 @@
+node_modules/
+dist/
+backend/data/app.db
+backend/data/app.db-shm
+backend/data/app.db-wal
+.env
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
