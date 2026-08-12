@@ -71,7 +71,6 @@ export default function Login() {
           bgcolor: '#fff',
           borderTopLeftRadius: 32,
           borderTopRightRadius: 32,
-          mt: -4,
           px: 3,
           pt: 4,
           pb: 3,
